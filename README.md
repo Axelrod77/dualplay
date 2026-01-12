@@ -21,7 +21,7 @@ Perfect for:
 
 ## 🚀 Try It
 
-**[Launch DualPlay →](https://YOUR_USERNAME.github.io/dualplay/)**
+**[Launch DualPlay →](https://Axelrod77.github.io/dualplay/)**
 
 ## ⌨️ Keyboard Shortcuts
 
